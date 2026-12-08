@@ -13,7 +13,8 @@ namespace Strawhenge.Builder.Unity.BuildItems.Snapping
 
         public bool CanFlip => _canFlip;
 
-        public FloatRange TiltRange => _tiltRange?.Value ?? FloatRange.Zero;
+        public FloatRange TiltRange => _tiltRange.TryGetFloatRange(out var value)
+            ? value
+            : FloatRange.Zero;
     }
 }
-
