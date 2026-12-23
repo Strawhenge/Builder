@@ -1,5 +1,6 @@
 using Strawhenge.Common.Ranges;
 using Strawhenge.Common.Unity.Serialization;
+using Strawhenge.Common.Unity.Serialization.SerializedFloatRange;
 using System;
 using UnityEngine;
 
@@ -13,8 +14,6 @@ namespace Strawhenge.Builder.Unity.BuildItems.Snapping
 
         public bool CanFlip => _canFlip;
 
-        public FloatRange TiltRange => _tiltRange.TryGetFloatRange(out var value)
-            ? value
-            : FloatRange.Zero;
+        public FloatRange TiltRange => _tiltRange.Value;
     }
 }

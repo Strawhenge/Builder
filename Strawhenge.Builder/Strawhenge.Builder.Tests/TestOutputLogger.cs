@@ -17,6 +17,8 @@ namespace Strawhenge.Builder.Tests
 
         public void LogException(Exception exception) => _testOutput.WriteLine(exception.ToString());
 
+        public bool IsEnabled(LogLevel level) => true;
+
         public void LogInformation(string message) => _testOutput.WriteLine(message);
 
         public void LogWarning(string message) => _testOutput.WriteLine($"[Warning] {message}");

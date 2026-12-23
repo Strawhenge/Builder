@@ -2,6 +2,7 @@
 using Strawhenge.Builder.Unity.BuildItems.Snapping;
 using Strawhenge.Builder.Unity.Components;
 using Strawhenge.Common;
+using Strawhenge.Common.Extensions;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.Events;

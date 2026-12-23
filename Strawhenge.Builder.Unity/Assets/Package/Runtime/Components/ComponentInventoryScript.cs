@@ -1,4 +1,5 @@
 ﻿using Strawhenge.Common.Unity;
+using Strawhenge.Common.Unity.Logging;
 using UnityEngine;
 
 namespace Strawhenge.Builder.Unity.Components

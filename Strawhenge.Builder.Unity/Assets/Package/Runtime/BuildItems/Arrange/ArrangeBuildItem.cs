@@ -1,5 +1,6 @@
 ﻿using Strawhenge.Builder.Unity.BuildItems.Snapping;
 using Strawhenge.Common.Unity;
+using Strawhenge.Common.Unity.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
